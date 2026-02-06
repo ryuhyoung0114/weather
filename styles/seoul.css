@@ -1,0 +1,31 @@
+body {background-color:#f5f5f5;}
+#wrap {
+    width:440px; height:956px; margin:0 auto;
+    background-image:url(../images/bg1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+#wrap #main_top {}
+#wrap #main_top p {}
+#wrap #main_top h1 {}
+#wrap #main_top h2 {}
+#wrap #main_top h2+p {} /* p:nth-child(4) */
+#wrap #main_top #temperture_top_low {}
+#wrap #main_top #temperture_top_low p {}
+#wrap #main_top #temperture_top_low p em {}
+#wrap #main_top #temperture_top_low p:nth-child(1) em {} /* 최고 */
+#wrap #main_top #temperture_top_low p:nth-child(2) em {} /* 최저 */
+#wrap #notice {}
+#wrap #notice h2 {}
+#wrap #notice p {}
+#wrap #notice p strong {}
+#wrap #btm_time {}
+#wrap #btm_time > p {}
+#wrap #btm_time #weather_time {}
+#wrap #btm_time #weather_time ol {}
+#wrap #btm_time #weather_time ol .data {}
+#wrap #btm_time #weather_time ol .data h3 {}
+#wrap #btm_time #weather_time ol .data p {}
+#wrap #btm_time #weather_time ol .data p img {}
+#wrap #btm_time #weather_time ol .data p:nth-child(3) {}
